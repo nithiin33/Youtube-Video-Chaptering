@@ -1,0 +1,7 @@
+pandas
+youtube-transcript-apia
+numpy
+matplotlib
+os
+dotenv
+re
